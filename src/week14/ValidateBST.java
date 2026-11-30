@@ -28,8 +28,7 @@ public class ValidateBST {
             return false;
         }
 
-        return validate(root.left, min, root.data)
-            && validate(root.right, root.data, max);
+        return validate(root.left, min, root.data) && validate(root.right, root.data, max);
     }
 
     public static void main(String[] args) {
